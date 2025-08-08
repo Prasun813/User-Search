@@ -1,0 +1,20 @@
+
+
+.secondcontent{
+    padding-top: 1rem;
+    /* box-shadow: 0 0 10px; */
+    display: flex;
+}
+
+.card{
+    width: 1290px;
+    display: flex;
+    margin: 10px;
+    img{
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        object-position: top;
+        border-radius: 50%;
+    }
+}
